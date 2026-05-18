@@ -1,0 +1,69 @@
+:root {
+  --candy-pink: #f72585;
+  --candy-purple: #7209b7;
+  --candy-blue: #4361ee;
+  --candy-cyan: #4cc9f0;
+  --candy-yellow: #ffd60a;
+  --candy-green: #06d6a0;
+  --candy-orange: #fb8500;
+  --bg: #0f0a1e;
+  --surface: #1a1235;
+  --surface2: #231a45;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #f0eaff;
+  --text-muted: #9580c0;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(76, 201, 240, 0.12), transparent 28%),
+    linear-gradient(180deg, #0f0a1e 0%, #110d2d 100%);
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: rgba(247, 37, 133, 0.25);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}

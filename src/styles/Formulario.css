@@ -1,0 +1,225 @@
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+input,
+select,
+textarea {
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  color: var(--text);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--candy-pink);
+  box-shadow: 0 0 0 3px rgba(247, 37, 133, 0.15);
+}
+/* Eliminar flechas en Chrome, Safari, Edge y Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.product-table-wrapper {
+  display: grid;
+  gap: 12px;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-table {
+  display: grid;
+  gap: 10px;
+}
+
+.product-table-head,
+.product-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1.7fr 0.8fr 0.9fr 0.9fr 0.5fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.product-table-head {
+  padding: 10px 12px;
+  background: var(--surface2);
+  border-radius: 14px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.product-row {
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+}
+
+.product-row select,
+.product-row input {
+  width: 100%;
+}
+
+.product-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.product-field-label {
+  display: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.product-subtotal {
+  text-align: right;
+  font-weight: 700;
+}
+
+.totals-box {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  padding: 18px;
+  background: var(--surface2);
+  border-radius: 18px;
+}
+
+.total-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: right;
+}
+
+.total-item .tl {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.total-item .tv {
+  font-size: 1.2rem;
+}
+
+.total-item.grand .tv {
+  color: var(--candy-green);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 920px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-table-head {
+    display: none;
+  }
+
+  .product-row {
+    grid-template-columns: 1fr;
+  }
+
+  .product-row {
+    padding: 16px 12px;
+  }
+
+  .product-field-label {
+    display: block;
+  }
+
+  .price-cell-inner {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .price-cell-inner input {
+    width: 100%;
+    padding-right: 90px;
+  }
+
+  .price-cell-inner .price-display {
+    position: absolute;
+    right: 10px;
+  }
+
+  .product-row .btn-remove {
+    justify-self: flex-end;
+    width: 48px;
+  }
+}
+
+.sena-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.sena-input-wrapper input {
+  width: 100%;
+  padding-right: 120px;
+}
+
+.sena-input-wrapper .sena-display {
+  position: absolute;
+  right: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  pointer-events: none;
+  font-size: 0.95rem;
+}
+
+.price-cell {
+  position: relative;
+}
+.price-cell input {
+  width: 100%;
+  padding-right: 90px;
+}
+.price-cell .price-display {
+  position: absolute;
+  right: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  pointer-events: none;
+}

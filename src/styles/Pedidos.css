@@ -1,0 +1,315 @@
+.filters-row {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.search-box,
+.filters-row select,
+.filters-row input {
+  width: 100%;
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  color: var(--text);
+}
+
+.pedidos-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.pedido-card {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 18px;
+  padding: 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.pedido-card:hover {
+  border-color: rgba(247, 37, 133, 0.4);
+}
+
+.pedido-card.completado {
+  border-left: 4px solid var(--candy-green);
+}
+
+.pedido-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.pedido-status-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.pedido-status-wrapper select {
+  background: var(--surface2);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 10px 12px;
+  color: var(--text);
+}
+
+.pedido-cliente {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.pedido-num,
+.pedido-meta {
+  color: var(--text-muted);
+}
+
+.pedido-productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pedido-info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+.prod-chip {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.pedido-table-wrapper {
+  overflow-x: auto;
+  margin-top: 18px;
+}
+
+.pedido-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.pedido-items-table th,
+.pedido-items-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.pedido-items-table th {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pedido-items-table td[data-label]::before {
+  content: attr(data-label);
+  display: none;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 6px;
+}
+
+.pedido-items-table tr:last-child td {
+  border-bottom: none;
+}
+
+.pedido-summary {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.pedido-summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--text-muted);
+}
+
+.pedido-summary-row strong {
+  color: var(--text);
+}
+
+.pedido-summary-row.grand {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.summary-note {
+  color: var(--candy-pink);
+}
+
+.pedido-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+}
+
+.pedido-total {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--candy-green);
+}
+
+.action-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.action-btn:hover {
+  border-color: var(--candy-cyan);
+  color: var(--candy-cyan);
+}
+
+.complete-btn:hover {
+  border-color: var(--candy-green);
+  color: var(--candy-green);
+}
+
+.badge {
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge-pendiente {
+  background: rgba(253, 216, 10, 0.15);
+  color: var(--candy-yellow);
+}
+
+.badge-preparacion {
+  background: rgba(251, 133, 0, 0.15);
+  color: var(--candy-orange);
+}
+
+.badge-listo {
+  background: rgba(76, 201, 240, 0.15);
+  color: var(--candy-cyan);
+}
+
+.badge-completado {
+  background: rgba(6, 214, 160, 0.15);
+  color: var(--candy-green);
+}
+
+.badge-cancelado {
+  background: rgba(247, 37, 133, 0.15);
+  color: var(--candy-pink);
+}
+
+.empty {
+  text-align: center;
+  padding: 48px 20px;
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 920px) {
+  .filters-row {
+    grid-template-columns: 1fr;
+  }
+
+  .pedido-card {
+    padding: 18px;
+  }
+
+  .pedido-header {
+    justify-content: space-between;
+  }
+
+  .pedido-status-wrapper {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .pedido-status-wrapper select {
+    width: 100%;
+  }
+
+  .pedido-info-row,
+  .pedido-productos,
+  .pedido-summary,
+  .pedido-actions {
+    width: 100%;
+  }
+
+  .pedido-table-wrapper {
+    overflow-x: unset;
+    margin-top: 18px;
+  }
+
+  .pedido-items-table {
+    display: block;
+    width: 100%;
+  }
+
+  .pedido-items-table thead {
+    display: none;
+  }
+
+  .pedido-items-table tbody {
+    display: grid;
+    gap: 12px;
+  }
+
+  .pedido-items-table tr {
+    display: grid;
+    gap: 12px;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+  }
+
+  .pedido-items-table td {
+    display: grid;
+    padding: 0;
+    border-bottom: none;
+  }
+
+  .pedido-items-table td[data-label]::before {
+    display: block;
+  }
+
+  .pedido-items-table td:last-child {
+    margin-bottom: 0;
+  }
+}
